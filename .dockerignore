@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git/
+.idea/
+*.log
+reports/
+screenshots/
+logs/
+chromedriver.exe

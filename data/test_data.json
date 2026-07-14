@@ -1,0 +1,41 @@
+{
+  "login": {
+    "valid_credentials": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "invalid_credentials": [
+      {"username": "invalid_user", "password": "secret_sauce"},
+      {"username": "standard_user", "password": "wrong_password"},
+      {"username": "", "password": "secret_sauce"},
+      {"username": "standard_user", "password": ""}
+    ],
+    "locked_out_user": {
+      "username": "locked_out_user",
+      "password": "secret_sauce"
+    }
+  },
+  "checkout": {
+    "valid_info": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "postal_code": "12345"
+    },
+    "invalid_info": [
+      {"first_name": "", "last_name": "Doe", "postal_code": "12345"},
+      {"first_name": "John", "last_name": "", "postal_code": "12345"},
+      {"first_name": "John", "last_name": "Doe", "postal_code": ""}
+    ]
+  },
+  "products": {
+    "product_names": [
+      "Sauce Labs Backpack",
+      "Sauce Labs Bike Light",
+      "Sauce Labs Bolt T-Shirt",
+      "Sauce Labs Fleece Jacket",
+      "Sauce Labs Onesie",
+      "Test.allTheThings() T-Shirt (Red)"
+    ],
+    "product_prices": [29.99, 9.99, 15.99, 49.99, 7.99, 15.99]
+  }
+}

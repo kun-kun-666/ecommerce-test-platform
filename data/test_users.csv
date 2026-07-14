@@ -1,0 +1,5 @@
+username,password,role,status
+standard_user,secret_sauce,standard,active
+locked_out_user,secret_sauce,locked,disabled
+problem_user,secret_sauce,problem,active
+performance_glitch_user,secret_sauce,performance,active

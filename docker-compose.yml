@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  test-runner:
+    build: .
+    image: ecommerce-test-platform
+    container_name: ecommerce-test-container
+    volumes:
+      - ./reports:/app/reports
+      - ./screenshots:/app/screenshots
+      - ./logs:/app/logs
+    command: python -m pytest -v --html=reports/report.html --self-contained-html
